@@ -45,4 +45,4 @@ Always happy to learn something new and to chat about any of these.
 
 ## Contact
 
-[LinkedIn](www.linkedin.com/in/sara-piñas-garcía) · sarapinasgarcia@gmail.com
+[LinkedIn](https://www.linkedin.com/in/sara-piñas-garcía) · sarapinasgarcia@gmail.com
